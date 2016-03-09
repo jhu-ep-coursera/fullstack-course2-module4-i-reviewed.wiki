@@ -10,7 +10,7 @@
 - [Q: DELETE method not working for logout and destroy actions](#q-delete-method-not-working-for-logout-and-destroy-actions)
 - [Q: Getting ExecJS error - could not find a JavaScript runtime](#q-getting-execjs-error---could-not-find-a-javascript-runtime)
 - [Q: Object does not support this property or method on Rails Windows](#q-object-does-not-support-this-property-or-method-on-rails-windows)
-- [Q: `routes.rb` not modified when running `rails g scaffold_controller`?(#q-routesrb-not-modified-when-running-rails-g-scaffold_controller)
+- [Q: `routes.rb` not modified when running `rails g scaffold_controller`?](#q-routesrb-not-modified-when-running-rails-g-scaffold_controller)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
