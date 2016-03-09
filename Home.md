@@ -138,4 +138,4 @@ then use the latest gem for "coffee-script-source" (like 1.10.0) - anything othe
 
 #### Q: `routes.rb` not modified when running `rails g scaffold_controller`?
 
-**A:** This might not have been completely clear from the videos, but `rails g scaffold_controller` only stubs out a new controller with its 7 RESTful actions and the views. For whatever reason, it does NOT modify the `routes.rb` file, so you will need to go in there and add `resources :resource_name` in there. 
+**A:** This might not have been completely clear from the video, but `rails g scaffold_controller` only stubs out a new controller with its 7 RESTful actions and the views. For whatever reason, it does NOT modify the `routes.rb` file, so you will need to go in there and add `resources :resource_name` in there. 
