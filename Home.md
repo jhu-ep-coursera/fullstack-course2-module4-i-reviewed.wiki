@@ -18,7 +18,7 @@
 
 #### Q: The rspec test spec/pagination_spec.rb fails
 
-Test rspec `spec/pagination_spec.rb` fails with the following error message:
+Test `spec/pagination_spec.rb` fails with the following error message:
 
 ```
 Failure/Error: click_link("#{p+1}", :href => "/?page=#{p+1}")
