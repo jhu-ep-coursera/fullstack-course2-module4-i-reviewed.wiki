@@ -46,7 +46,7 @@ Rails.application.routes.draw do
 end
 ```
 
-For example, verify that when you login to the site, in the pagination control,
+Verify that when you login to the site, in the pagination control,
 that the HTML for the link to the second page is as following:
 
 ```html
